@@ -1,0 +1,26 @@
+.history {
+  background: #1b1b1b;
+  color: #aaa;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  max-height: 80px; /* limit height so it doesn't push calculator down */
+  overflow-y: auto;
+  text-align: right;
+}
+
+.history-item {
+  margin: 2px 0;
+  padding: 2px;
+  transition: color 0.2s ease;
+}
+
+.history-item:hover {
+  color: #fff;
+}
+
+.history-empty {
+  color: #555;
+  font-style: italic;
+}
