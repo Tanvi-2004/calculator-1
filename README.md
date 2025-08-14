@@ -24,4 +24,4 @@ Works **offline** after initial load
 
 ### Clone the Repository
 ```bash
-git clone https://github.com/Tanvi-2004/Calculator.git
+git clone https://github.com/Tanvi-2004/calculator-1.git
